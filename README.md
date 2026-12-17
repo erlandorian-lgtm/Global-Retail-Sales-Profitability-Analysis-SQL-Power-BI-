@@ -20,7 +20,7 @@ An end-to-end data analysis and business intelligence portfolio project examinin
 ## Key Business Insights (PostgreSQL & Power BI)
 
 * **Market & Regional Performance:** **APAC** generates the highest revenue among global markets, followed by the **US**, **EU**, and **LATAM**. At the sub-region level, **Central** leads overall sales volume.
-* **Category & Margin Leaks:** **Technology** delivers the strongest revenue and profit contribution. By contrast, **Furniture**—specifically **Tables**—is the least profitable sub-category (`$1467497.8` total profit, `11.61%` margin), coinciding with an average discount of `0.14%` and average shipping cost of `$26.37` per order.
+* **Category & Margin Leaks:** **Technology** delivers the strongest revenue and profit contribution. By contrast, **Furniture**—specifically **Tables**—is the least profitable sub-category (`$1467497.8` total profit, `11.61%` margin), coinciding with an average discount of `14.29%` and average shipping cost of `$26.37` per order.
 * **Customer Segments:** **Consumer** drives **51.94%** of total sales (`$6.56M`), followed by **Corporate** at **30.61%** (`$3.87M`) and **Home Office** at **17.44%** (`$2.20M`).
 * **Shipping & Fulfillment:** **Standard Class** is the most common shipping mode at `60%` of orders (`$26.37` avg. shipping cost), serving as the primary option for balancing delivery speed and fulfillment expense.
 
