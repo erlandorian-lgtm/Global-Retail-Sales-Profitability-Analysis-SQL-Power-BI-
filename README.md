@@ -27,9 +27,11 @@ An end-to-end data analysis and business intelligence project examining **51,000
 ## Dashboard Architecture (Power BI)
 
 1. **Executive Overview (`Sales Performance`):** High-level KPI cards with DAX Year-over-Year (`vs LY`) variance indicators, sparkline trends, monthly sales vs. profit tracking, and market/category breakdowns.
+   ![Executive Overview](dashboard/Screenshot%202026-12-17%20121709.png)
 2. **Sales Analysis:** Chronological revenue and profit trends, regional performance rankings, and category profitability comparisons.
+   ![Sales Analysis](dashboard/Screenshot%202026-12-17%20121718.png)
 3. **Product & Customer Insights:** Top 10 products and top 10 customers by revenue, sub-category rankings, and segment revenue contribution.
-
+   ![Product & Customer Insights](dashboard/Screenshot%202026-12-17%20121725.png)
 ---
 
 ## Tools & Technical Highlights
